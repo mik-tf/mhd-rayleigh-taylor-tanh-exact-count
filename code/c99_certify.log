@@ -1,0 +1,34 @@
+=== Zero-libm C99 MHD Rayleigh-Taylor Tanh Interval Certificate ===
+    TRIAL_WITNESS sech(y/L): M=[0x1.962fc962fc95fp-1,0x1.962fc962fc968p-1] -W/M=[0x1.8a326cf098d28p-1,0x1.8a326cf098d44p-1] < hi=[0x1.224242424241ap+2,0x1.2242424242431p+2]
+  CASE L=2.50 A=0.80 B0=1.50 k=0.20: nu=[0x1.9c5c0a0862f36p+1,0x1.9c5c0a0862f44p+1] kc=[0x1.49e33b39e8c2ap+0,0x1.49e33b39e8c37p+0] N=3 U0=[0x1.d06a039d36cf7p-1,0x1.d06a039d36d16p-1] sand=[0x1.0202020202016p-1,0x1.2242424242431p+2]
+    TRIAL_WITNESS sech(y/L): M=[0x1.c1b4e81b4e814p+1,0x1.c1b4e81b4e82p+1] -W/M=[0x1.321f20c797b15p+0,0x1.321f20c797b32p+0] < hi=[0x1.907d4a16e3af4p+2,0x1.907d4a16e3b1ep+2]
+  CASE L=2.50 A=0.80 B0=1.50 k=0.60: nu=[0x1.9c5c0a0862f36p+1,0x1.9c5c0a0862f44p+1] kc=[0x1.49e33b39e8c2ap+0,0x1.49e33b39e8c37p+0] N=2 U0=[0x1.40643b4582f2ap+0,0x1.40643b4582f48p+0] sand=[0x1.63fd9730ca62dp-1,0x1.907d4a16e3b1ep+2]
+    TRIAL_WITNESS sech(y/L): M=[0x1.1e81b4e81b4e4p+3,0x1.1e81b4e81b4ecp+3] -W/M=[0x1.ff3ccea143462p-2,0x1.ff3ccea1434dap-2] < hi=[0x1.d5833a1583373p+1,0x1.d5833a15833d3p+1]
+  CASE L=2.50 A=0.80 B0=1.50 k=1.00: nu=[0x1.9c5c0a0862f36p+1,0x1.9c5c0a0862f44p+1] kc=[0x1.49e33b39e8c2ap+0,0x1.49e33b39e8c37p+0] N=1 U0=[0x1.779c2e779c2c3p-1,0x1.779c2e779c30cp-1] sand=[0x1.a15833a15830fp-2,0x1.d5833a15833d3p+1]
+  CASE L=2.50 A=0.80 B0=1.50 k=1.50: nu=[0x1.9c5c0a0862f36p+1,0x1.9c5c0a0862f44p+1] kc=[0x1.49e33b39e8c2ap+0,0x1.49e33b39e8c37p+0] N=0 B02=[0x1.1ffffffffffffp+1,0x1.2000000000001p+1] > Bc02=[0x1.b7c7f310b5157p+0,0x1.b7c7f310b516cp+0]
+    TRIAL_WITNESS sech(y/L): M=[0x1.c1b4e81b4e814p+4,0x1.c1b4e81b4e82p+4] -W/M=[0x1.321f20c797b15p-3,0x1.321f20c797b32p-3] < hi=[0x1.63fd9730ca62dp-3,0x1.63fd9730ca652p-3]
+  CASE L=2.50 A=0.10 B0=1.50 k=0.60: nu=[0x1.9c5c0a0862f36p+1,0x1.9c5c0a0862f44p+1] kc=[0x1.49e33b39e8c2ap+0,0x1.49e33b39e8c37p+0] N=2 U0=[0x1.40643b4582f2ap-3,0x1.40643b4582f48p-3] sand=[0x1.2343d8cad4224p-3,0x1.63fd9730ca652p-3]
+    TRIAL_WITNESS sech(y/L): M=[0x1.67c3ece2a5344p+2,0x1.67c3ece2a534ep+2] -W/M=[0x1.7ea6e8f97d9d9p-1,0x1.7ea6e8f97d9fep-1] < hi=[0x1.907d4a16e3af1p+0,0x1.907d4a16e3b1bp+0]
+  CASE L=2.50 A=0.50 B0=1.50 k=0.60: nu=[0x1.9c5c0a0862f36p+1,0x1.9c5c0a0862f44p+1] kc=[0x1.49e33b39e8c2ap+0,0x1.49e33b39e8c37p+0] N=2 U0=[0x1.907d4a16e3af4p-1,0x1.907d4a16e3b19p-1] sand=[0x1.0afe316497ca1p-1,0x1.907d4a16e3b1bp+0]
+    TRIAL_WITNESS sech(y/L): M=[0x1.7ab34a31f1448p+1,0x1.7ab34a31f1452p+1] -W/M=[0x1.6b84f6ed04228p+0,0x1.6b84f6ed0424ap+0] < hi=[0x1.db94c7fb2e5f6p+4,0x1.db94c7fb2e628p+4]
+  CASE L=2.50 A=0.95 B0=1.50 k=0.60: nu=[0x1.9c5c0a0862f36p+1,0x1.9c5c0a0862f44p+1] kc=[0x1.49e33b39e8c2ap+0,0x1.49e33b39e8c37p+0] N=2 U0=[0x1.7c7706628b8p+0,0x1.7c7706628b824p+0] sand=[0x1.86386f93053bp-1,0x1.db94c7fb2e628p+4]
+    TRIAL_WITNESS sech(y/L): M=[0x1.6b663a449c879p+1,0x1.6b663a449c883p+1] -W/M=[0x1.7ad3522a321e8p+0,0x1.7ad3522a3220cp+0] < hi=[0x1.35c0e74db4191p+7,0x1.35c0e74db41b2p+7]
+  CASE L=2.50 A=0.99 B0=1.50 k=0.60: nu=[0x1.9c5c0a0862f36p+1,0x1.9c5c0a0862f44p+1] kc=[0x1.49e33b39e8c2ap+0,0x1.49e33b39e8c37p+0] N=2 U0=[0x1.8c7c095938729p+0,0x1.8c7c09593874ep+0] sand=[0x1.8e7a16428358p-1,0x1.35c0e74db41b2p+7]
+  CASE L=0.05 A=0.80 B0=1.50 k=1.00: nu=[0x1.c7abcff3a65a2p-3,0x1.c7abcff3a65bep-3] kc=[0x1.1ccb61f847f84p+2,0x1.1ccb61f847f97p+2] N=1 U0=[0x1.6226b90226b82p+2,0x1.6226b90226b9ep+2] sand=[0x1.89805bc9805abp+1,0x1.bab06742b0689p+4]
+  CASE L=0.05 A=0.80 B0=1.50 k=5.50: nu=[0x1.c7abcff3a65a2p-3,0x1.c7abcff3a65bep-3] kc=[0x1.1ccb61f847f84p+2,0x1.1ccb61f847f97p+2] N=0 B02=[0x1.1ffffffffffffp+1,0x1.2000000000001p+1] > Bc02=[0x1.bed61bed61be3p+0,0x1.bed61bed61bf8p+0]
+BOX COVERAGE PASS: 196 (A, L) parameter boxes certified (nu > 0, Atwood bounds separated, benchmark ordering)
+ALL C99 INTERVAL CERTIFICATES PASSED (cases=10)
+
+SABOTAGE POSITIVE CONTROL: PASS (exit=0)
+SABOTAGE MUTANT 1 (missing_1_over_L): REJECTED (exit=1)
+SABOTAGE MUTANT 2 (inverted_atwood_sandwich): REJECTED (exit=1)
+SABOTAGE MUTANT 3 (false_integer_cutoff): REJECTED (exit=1)
+SABOTAGE MUTANT 4 (corrupted_b_crit): REJECTED (exit=1)
+SABOTAGE SUITE: PASS (1 control accepted, 4 mutants rejected)
+
+C99 Compiler Hygiene:
+  GCC: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+  FMA=0 (objdump -d FMA lines: O0=0 O1=0 O2=0 O3=0 san=0)
+  -O0 == -O2 (SHA-256: 2d4509b9228b0728bded57d2a9cf13c66cb76548925218169f93e0d77146e4ac)
+  -O0 == -O1 == -O2 == -O3 == GCC-O1-UBSan byte-identical (sabotage SHA-256: 2e715b34e6dc28ee55987bd0fe86d933533df545154f2d90e883b633902905b0)
+  libm=none (compiled without -lm)

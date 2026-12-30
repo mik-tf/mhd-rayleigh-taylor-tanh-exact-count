@@ -1,0 +1,2 @@
+=== SymPy Symbolic PDE & Darboux Checks ===
+SYMPY PASS: Darboux A*A, A A*, j=0,1,2 eigenfunctions, and rho' exact zero residual.

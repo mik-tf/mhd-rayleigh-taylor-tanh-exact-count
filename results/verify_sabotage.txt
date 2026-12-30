@@ -1,0 +1,5 @@
+=== Fast Sabotage Controls ===
+FAST CONTROL: PASS (N_RT=2)
+FAST MUTANT 1 (missing_1_over_L): REJECTED
+FAST MUTANT 2 (neutral_endpoint_included): REJECTED
+FAST SABOTAGE: PASS

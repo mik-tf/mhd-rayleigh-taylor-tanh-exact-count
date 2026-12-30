@@ -1,0 +1,6 @@
+=== Exact Rational Verification (fractions.Fraction) ===
+  Exact rational mode j=0: Bcrit2=6 > B0^2=1, Uj=5/18, sandwich=[5/27, 5/9]
+  Exact rational mode j=1: Bcrit2=2 > B0^2=1, Uj=1/18, sandwich=[1/27, 1/9]
+  Exact rational mode j=2: Bcrit2=1 <= B0^2=1 (neutral/stable)
+  Exact rational mode j=3: Bcrit2=3/5 <= B0^2=1 (neutral/stable)
+EXACT RATIONAL CHECKS: PASS

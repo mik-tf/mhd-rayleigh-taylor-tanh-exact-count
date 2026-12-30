@@ -1,0 +1,5 @@
+=== Adversarial Boundary-Hypothesis Scan ===
+  Integer threshold nu-q=2 => N_RT=2 (neutral j=2 excluded): PASS
+  Extreme A=0.999 & A=1e-6 Atwood invariance: PASS
+  Small-L=1e-6 Chandrasekhar cutoff err=2.95933e-5 < kc_Ch^2*L: PASS
+BOUNDARY SCAN: PASS

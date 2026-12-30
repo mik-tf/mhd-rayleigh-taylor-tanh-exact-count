@@ -1,0 +1,32 @@
+{
+  "title": "Exact Instability Count and Growth-Rate Sandwich for the Two-Dimensional Non-Boussinesq Magnetohydrodynamic Rayleigh-Taylor Layer",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/mhd-rayleigh-taylor-tanh-exact-count",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We analyze the linearized normal-mode spectrum of two-dimensional ideal incompressible magnetohydrodynamics with a continuous heavy-on-top stratification rho(y) = rho_0 (1 + A tanh(y/L)) for arbitrary Atwood number A in (0, 1), uniform gravity -g hat{y}, and uniform horizontal magnetic field B_0 hat{x}. In the H^1(R)-equivalent kinetic metric M[w], the squared-growth-rate pencil reduces to a bounded self-adjoint operator whose essential spectrum is bounded strictly away from zero, isolating every unstable mode as a simple real growing exponent s_j^2 &gt; 0. At marginal stability s^2 = 0, the non-Boussinesq inertia density cancels identically, reducing marginal stability to the exact Poschl-Teller Schrodinger operator -w'' - (g Delta_rho / (L B_0^2)) sech^2(y/L) w = -k^2 w with Delta_rho = A rho_0. Setting nu(nu+1) = g Delta_rho L / B_0^2 and q = k L &gt; 0, we prove the exact Atwood-independent instability count N_RT = max(0, ceil(nu - q)), magnetic cutoff wavenumber k_c = nu / L, and critical magnetic field thresholds B_{crit, j}^2 = g Delta_rho L / ((q + j)(q + j + 1)), together with closed-form marginal eigenfunctions and the two-sided variational growth-rate sandwich U_j / (1 + A) &lt; s_j^2 &lt; U_j / (1 - A) where U_j = k^2 (B_{crit, j}^2 - B_0^2) / rho_0, recovering both the Boussinesq limit (A -&gt; 0+) and Chandrasekhar's sharp-interface limit (L -&gt; 0+). The rational/algebraic Darboux, counting, threshold, single-quotient sandwich, and asymptotic-rate skeleton is formalized in standalone Lean 4.36.0 (zero sorry, standard axioms only) and cross-checked by a zero-libm strict C99 interval certifier and 50-digit shooting and finite-element/Chebyshev solvers.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Rayleigh-Taylor instability",
+    "magnetohydrodynamics",
+    "non-Boussinesq stratification",
+    "Poschl-Teller operator",
+    "Darboux factorization",
+    "spectral bounds",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

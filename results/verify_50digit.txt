@@ -1,0 +1,39 @@
+=== 50-digit mpmath + FEM + Chebyshev Verification ===
+Case L=2.5, rho0=1.7, g=9.0, A=0.8, B0=1.5, k=0.2: nu=3.22155881319, N_RT=3
+  j=0: lo=0.5039215686 < s2_dop=1.0396561512 (s2_50=1.0396561324681) < hi=4.535294118 | |50d-DOP853|=1.88e-08 | |cheb-DOP|=1.29e-10 | |fem-DOP|=1.41e-05
+  j=1: lo=0.07725490196 < s2_dop=0.170088560072 < hi=0.6952941176 | |cheb-DOP|=2.76e-11 | |fem-DOP|=2.70e-05
+  j=2: lo=0.01630252101 < s2_dop=0.032216784987 < hi=0.1467226891 | |cheb-DOP|=1.48e-10 | |fem-DOP|=2.81e-05
+Case L=2.5, rho0=1.7, g=9.0, A=0.8, B0=1.5, k=0.6: nu=3.22155881319, N_RT=2
+  j=0: lo=0.6952941176 < s2_dop=1.4407717209 (s2_50=1.4407716091396) < hi=6.257647059 | |50d-DOP853|=1.12e-07 | |cheb-DOP|=8.22e-13 | |fem-DOP|=6.13e-05
+  j=1: lo=0.1467226891 < s2_dop=0.2871562924 (s2_50=0.28715569596585) < hi=1.320504202 | |50d-DOP853|=5.96e-07 | |cheb-DOP|=7.09e-10 | |fem-DOP|=1.35e-04
+Case L=2.5, rho0=1.7, g=9.0, A=0.8, B0=1.5, k=1.0: nu=3.22155881319, N_RT=1
+  j=0: lo=0.4075630252 < s2_dop=0.782850593767 < hi=3.668067227 | |cheb-DOP|=3.43e-10 | |fem-DOP|=8.71e-05
+Case L=2.5, rho0=1.7, g=9.0, A=0.8, B0=1.5, k=1.5: nu=3.22155881319, N_RT=0
+Case L=1.0, rho0=1.0, g=7.5, A=0.8, B0=1.0, k=1.5: nu=2.0, N_RT=1
+  j=0: lo=0.75 < s2_dop=1.4404751511 (s2_50=1.440474935239) < hi=6.75 | |50d-DOP853|=2.16e-07 | |cheb-DOP|=2.99e-11 | |fem-DOP|=1.26e-04
+
+--- Atwood-independence sweep (fixed Delta_rho = 1.36, L=2.5, g=9.0, B0=1.5, k=0.6) ---
+  A=0.05: N_RT=2, s0^2/U0=1.0004440125 in [0.952381, 1.052632]
+  A=0.20: N_RT=2, s0^2/U0=1.0072020386 in [0.833333, 1.250000]
+  A=0.50: N_RT=2, s0^2/U0=1.0488787938 in [0.666667, 2.000000]
+  A=0.80: N_RT=2, s0^2/U0=1.1512088389 in [0.555556, 5.000000]
+  A=0.95: N_RT=2, s0^2/U0=1.2536095871 in [0.512821, 20.000000]
+  A=0.99: N_RT=2, s0^2/U0=1.2936012180 in [0.502513, 100.000000]
+
+=== Boussinesq (A->0+) & Chandrasekhar (L->0+) Limit Verification ===
+  Boussinesq A=0.8: rel_err=1.51208839e-01 <= A/(1-A)=4.000000 (rel_err/A^2=0.23626)
+  Boussinesq A=0.4: rel_err=3.01580721e-02 <= A/(1-A)=0.666667 (rel_err/A^2=0.18849)
+  Boussinesq A=0.2: rel_err=7.20203865e-03 <= A/(1-A)=0.250000 (rel_err/A^2=0.18005)
+  Boussinesq A=0.1: rel_err=1.78087471e-03 <= A/(1-A)=0.111111 (rel_err/A^2=0.17809)
+  Boussinesq A=0.05: rel_err=4.44012498e-04 <= A/(1-A)=0.052632 (rel_err/A^2=0.17760)
+  Chandrasekhar L=1.0: N_RT=1, kc=1.885372 -> kc_Ch=5.440000, s0^2=2.53607998 -> s_Ch^2=5.87647059
+  Chandrasekhar L=0.4: N_RT=1, kc=2.643905 -> kc_Ch=5.440000, s0^2=4.16643360 -> s_Ch^2=5.87647059
+  Chandrasekhar L=0.1: N_RT=1, kc=3.910668 -> kc_Ch=5.440000, s0^2=5.39743196 -> s_Ch^2=5.87647059
+  Chandrasekhar L=0.04: N_RT=1, kc=4.595321 -> kc_Ch=5.440000, s0^2=5.68121985 -> s_Ch^2=5.87647059
+  Chandrasekhar L=0.01: N_RT=1, kc=5.172457 -> kc_Ch=5.440000, s0^2=5.82723733 -> s_Ch^2=5.87647059
+=== Python Paired Control & Sabotage Suite ===
+PYTHON POSITIVE CONTROL: PASS (N_RT=2, sandwich satisfied)
+PYTHON MUTANT 1 (missing_1_over_L): REJECTED (pred=1 != fem=2)
+PYTHON MUTANT 2 (inverted_sandwich): REJECTED
+PYTHON MUTANT 3 (inverted_gravity): REJECTED (count=0 != 2)
+PYTHON SABOTAGE SUITE: PASS (1 control accepted, 3 mutants rejected)

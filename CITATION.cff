@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Exact Instability Count and Growth-Rate Sandwich for the Two-Dimensional Non-Boussinesq Magnetohydrodynamic Rayleigh-Taylor Layer"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/mhd-rayleigh-taylor-tanh-exact-count"
+license: CC-BY-4.0
+keywords:
+  - Rayleigh-Taylor instability
+  - magnetohydrodynamics
+  - non-Boussinesq stratification
+  - Poschl-Teller operator
+  - Darboux factorization
+  - spectral bounds
+  - Lean 4
