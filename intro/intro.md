@@ -27,7 +27,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Rayleigh-Taylor instability; magnetohydrodynamics; non-Boussinesq fluid; Pöschl-Teller well; magnetic stabilization; Lean 4.
 
-*Version 1.0, 2026-12-30. A DOI will be assigned on archival release. Companion introduction. The text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [doi:10.5281/zenodo.25798698](https://doi.org/10.5281/zenodo.25798698). Companion introduction. The text is licensed under CC BY 4.0.*
 
 # Heavy over light, held by magnetic strings {#sec.intro}
 

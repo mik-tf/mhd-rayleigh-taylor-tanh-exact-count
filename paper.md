@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 76E25 (primary); 76W05, 34L40, 47A75 (secondary).
 
-*Version 1.0, 2026-12-30. A DOI will be assigned on archival release. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-30. DOI: [doi:10.5281/zenodo.25798698](https://doi.org/10.5281/zenodo.25798698). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -310,7 +310,7 @@ The theorem applies under the stated assumptions: two-dimensional perturbations 
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/mhd-rayleigh-taylor-tanh-exact-count (the archived DOI is added in version 1.0.1): standalone Lean 4.36.0 formalization and `Challenge.lean` (`lean/`), zero-`libm` C99 interval certifier and rational/boundary/sabotage checks (`code/`), 50-digit shooting and spectral verification (`scripts/verify_50digit.py`), figure generation scripts (`figures/`, `intro/figures/`), archived verification logs and SHA-256 manifest (`results/`), and BibTeX bibliography (`references.bib`). Reproducibility targets are provided in `Makefile` (`make c99`, `make check`, `make mpmath`, `make scan`, `make sabotage`, `make lean`, `make figures`, `make pdf`).
+The code and data are archived at https://github.com/mik-tf/mhd-rayleigh-taylor-tanh-exact-count (DOI: 10.5281/zenodo.25798698): standalone Lean 4.36.0 formalization and `Challenge.lean` (`lean/`), zero-`libm` C99 interval certifier and rational/boundary/sabotage checks (`code/`), 50-digit shooting and spectral verification (`scripts/verify_50digit.py`), figure generation scripts (`figures/`, `intro/figures/`), archived verification logs and SHA-256 manifest (`results/`), and BibTeX bibliography (`references.bib`). Reproducibility targets are provided in `Makefile` (`make c99`, `make check`, `make mpmath`, `make scan`, `make sabotage`, `make lean`, `make figures`, `make pdf`).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

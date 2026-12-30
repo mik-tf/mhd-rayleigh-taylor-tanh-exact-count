@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-30. (DOI: [10.5281/zenodo.25798698](https://doi.org/10.5281/zenodo.25798698))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798698.svg)](https://doi.org/10.5281/zenodo.25798698)
 
 Exact Atwood-independent instability count `N_RT = max(0, ceil(nu - k L))`, magnetic cutoff `k_c = nu / L`, critical magnetic field thresholds `B_{crit, j}^2`, and two-sided variational growth-rate sandwich `U_j / (1 + A) < s_j^2 < U_j / (1 - A)` for two-dimensional ideal incompressible MHD with smooth heavy-on-top stratification `rho(y) = rho_0 (1 + A tanh(y/L))`, `A in (0, 1)`.
 
@@ -40,7 +42,7 @@ make lean       # builds Lean 4.36.0 proofs and runs leanchecker
 
 ## Cite as
 
-Michaël Perreault, *Exact Instability Count and Growth-Rate Sandwich for the Two-Dimensional Non-Boussinesq Magnetohydrodynamic Rayleigh-Taylor Layer*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Exact Instability Count and Growth-Rate Sandwich for the Two-Dimensional Non-Boussinesq Magnetohydrodynamic Rayleigh-Taylor Layer*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
